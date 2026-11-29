@@ -39,7 +39,7 @@ python3 scripts/serve.py
 
 PropMind is a real-estate lifecycle platform in development. This public repository provides a **manual Evidence Register pilot**: record a finding, a PDF page/region or an IFC element ID, source revision, reviewer and decision history. The current UI is in Russian; the [bilingual room walkthrough](docs/DEMO.md) maps the controls to English.
 
-Run the three commands above and open **http://127.0.0.1:8080/propmind-design/evidence/**. Python 3.10+ is sufficient to serve the UI; Node.js 22+ is only needed for developer checks. For facility management, try the [repeat-request exercise](docs/REPEAT_REQUEST_DEMO.md).
+[Open the live demo](https://alexnovikov77.github.io/propmind-design/evidence/) or run the three commands above and open **http://127.0.0.1:8080/propmind-design/evidence/**. Python 3.10+ is sufficient to serve the UI; Node.js 22+ is only needed for developer checks. For facility management, try the [repeat-request exercise](docs/REPEAT_REQUEST_DEMO.md).
 
 Try a synthetic room-706 finding, review it, change its content and export JSON. The change returns the reviewed finding to draft while retaining its history. The pilot stores data in the current browser's localStorage. It does not upload source documents, parse PDF/IFC, authenticate reviewers or provide shared team storage. Keep customer documents, personal data and credentials out of public Issues and examples.
 
@@ -77,7 +77,7 @@ If this workflow is useful, a GitHub star helps you bookmark the project. More u
 | Мобильный концепт | /concepts/liquid-glass/ | Сохранённый макет от 5 июля: смена, заработок, сводка руководителя |
 | Концепт Битрикс24 | /b24/ | Канбан, Гант, задача и планируемые сценарии автоматизации |
 
-После публикации главная будет доступна по стандартному адресу [GitHub Pages](https://alexnovikov77.github.io/propmind-design/). Пока изменения не перенесены в main, опубликованная страница может показывать прежнюю версию.
+[Главная страница PropMind](https://alexnovikov77.github.io/propmind-design/) открывает реестр и оба UI-концепта.
 
 ## Запуск
 
