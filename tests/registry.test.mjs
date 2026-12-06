@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {
   STORAGE_KEY, BACKUP_KEY, emptyRegistry, createFinding, editFinding,
   transitionFinding, evidenceGaps, replaceFinding, parseRegistry,
-  saveRegistry, importRegistry, filterFindings,
+  saveRegistry, importRegistry, filterFindings, readRegistryFile,
 } from '../assets/registry.mjs';
 
 const now = '2026-10-15T12:00:00.000Z';
@@ -81,6 +81,27 @@ test('JSON export/import round-trips source, coordinates, human review and histo
   const data = registry(confirm(finding()));
   assert.deepEqual(parseRegistry(JSON.stringify(data)), data);
 });
+test('formatted v1 archives use the compact registry limit after parsing', async () => {
+  const data = emptyRegistry(later);
+  data.findings = Array.from({ length: 500 }, (_, i) => transitionFinding(
+    createFinding({ ...pdf(), excerpt: '界'.repeat(4000) }, { id: `ER-${i}`, now }),
+    'confirmed', { actor: 'Инженер', note: '界'.repeat(690), now: later },
+  ));
+  const compact = JSON.stringify(data);
+  const formatted = JSON.stringify(data, null, 2);
+  const archive = new Blob([formatted]);
+  assert.ok(formatted.length > 3_000_000);
+  assert.ok(archive.size > 8_000_000);
+  assert.deepEqual(parseRegistry(compact), data);
+  assert.deepEqual(await readRegistryFile(archive), data);
+
+  for (const record of data.findings) record.history[1].note += '界'.repeat(300);
+  await assert.rejects(readRegistryFile(new Blob([JSON.stringify(data)])), /Реестр в компактном JSON превышает/);
+});
+test('oversized archive is rejected before reading it', async () => {
+  const file = { size: 12_000_001, text() { assert.fail('oversized archive was read'); } };
+  await assert.rejects(readRegistryFile(file), /Размер файла JSON превышает 12 МБ/);
+});
 test('unsupported, damaged, duplicated and incomplete imports are rejected', () => {
   assert.throws(() => parseRegistry('broken'), /JSON/);
   assert.throws(() => parseRegistry('{"schemaVersion":2,"findings":[]}'), /версия/);
@@ -147,6 +168,14 @@ test('backup failure and invalid incoming data never replace the current registr
   assert.deepEqual(parseRegistry(storage.getItem(STORAGE_KEY)), before);
   assert.throws(() => importRegistry(storage, before, { schemaVersion: 99 }), /версия/);
   assert.equal(storage.getItem(BACKUP_KEY), null);
+});
+test('if imported data cannot be saved, the previous registry is still available', () => {
+  const storage = memoryStorage(STORAGE_KEY);
+  const before = registry(confirm(finding()));
+  storage.values.set(STORAGE_KEY, JSON.stringify(before));
+  assert.throws(() => importRegistry(storage, before, emptyRegistry(later)), /не смог сохранить/);
+  assert.deepEqual(parseRegistry(storage.getItem(STORAGE_KEY)), before);
+  assert.deepEqual(parseRegistry(storage.getItem(BACKUP_KEY)), before);
 });
 test('filters combine text, pipeline, severity and status without mutating records', () => {
   const records = [finding(), createFinding({ ...pdf(), title: 'Серийный номер', sourceFile: 'MEP.ifc', pipeline: 'IFC Deep Check', location: {}, severity: 'critical' }, { id: 'ER-2', now })];

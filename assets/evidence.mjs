@@ -1,7 +1,7 @@
 import {
   STORAGE_KEY, BACKUP_KEY, emptyRegistry, createFinding, editFinding,
   transitionFinding, evidenceGaps, replaceFinding, parseRegistry,
-  saveRegistry, importRegistry, filterFindings,
+  saveRegistry, importRegistry, filterFindings, readRegistryFile,
 } from './registry.mjs';
 
 const $ = id => document.getElementById(id);
@@ -246,11 +246,11 @@ $('import-file').addEventListener('change', async () => {
   const file = $('import-file').files[0];
   if (!file) return;
   try {
-    if (file.size > 3_000_000) throw new Error('Размер JSON превышает 3 МБ.');
-    const raw = await file.text();
-    if ($('import-file').files[0] !== file) return;
-    previewImport(parseRegistry(raw));
-  } catch (error) { formError('import-error', error); }
+    const incoming = await readRegistryFile(file);
+    if ($('import-file').files[0] === file) previewImport(incoming);
+  } catch (error) {
+    if ($('import-file').files[0] === file) formError('import-error', error);
+  }
 });
 $('confirm-import').addEventListener('click', () => {
   if (!pendingImport) return;

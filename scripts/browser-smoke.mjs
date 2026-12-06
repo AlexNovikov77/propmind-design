@@ -3,6 +3,7 @@
 import assert from 'node:assert/strict';
 import { mkdir, readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
+import { createFinding, emptyRegistry, transitionFinding } from '../assets/registry.mjs';
 const require = createRequire(import.meta.url);
 let chromium;
 try { ({ chromium } = require('playwright')); }
@@ -156,6 +157,51 @@ try {
     assert.equal(await tab.locator('#add-finding').isDisabled(), true);
     if (mode === 'corrupt') assert.equal(await tab.evaluate(k => localStorage.getItem(k), key), 'CORRUPT-ORIGINAL');
     await isolated.close();
+  }
+  // Restore an actual download with 390 reviewed findings into a clean profile.
+  const largeRegistry = emptyRegistry('2026-10-15T12:00:00.000Z');
+  largeRegistry.findings = Array.from({ length: 390 }, (_, index) => {
+    const record = createFinding({
+      title: `[ДЕМО] Замечание ${index + 1}`, project: '[ДЕМО] Объект', pipeline: 'PDF Scan',
+      severity: 'medium', owner: 'Инженер', sourceFile: 'demo.pdf', revision: 'R01',
+      excerpt: 'я'.repeat(3900), location: { page: 1, x: 0, y: 0, width: 10, height: 10 },
+    }, { id: `TEST-${index + 1}`, now: largeRegistry.updatedAt });
+    return transitionFinding(record, 'confirmed', { actor: 'Инженер', note: 'Проверен лист', now: largeRegistry.updatedAt });
+  });
+  for (const viewport of [{ width: 1440, height: 1000 }, { width: 390, height: 844 }]) {
+    const source = await browser.newContext({ viewport, acceptDownloads: true });
+    const target = await browser.newContext({ viewport });
+    try {
+      const original = await source.newPage();
+      const restored = await target.newPage();
+      for (const tab of [original, restored]) {
+        tab.on('pageerror', error => errors.push(error.message));
+        await tab.goto(base + 'evidence/');
+      }
+      await original.evaluate(async registry => {
+        const { saveRegistry } = await import('../assets/registry.mjs');
+        saveRegistry(localStorage, registry);
+      }, largeRegistry);
+      await original.reload();
+      assert.equal(await original.locator('#total-count').innerText(), '390');
+      const downloaded = original.waitForEvent('download');
+      await original.locator('#export-json').click();
+      const archive = await (await downloaded).path();
+      assert.ok((await readFile(archive)).length > 3_000_000);
+
+      await restored.locator('#import-json').click();
+      await restored.locator('#import-file').setInputFiles(archive);
+      const preview = restored.locator('#confirm-import:enabled');
+      const importError = restored.locator('#import-error:not([hidden])');
+      await visible(preview.or(importError));
+      assert.equal(await importError.count(), 0, `Restore failed at ${viewport.width}px: ${await restored.locator('#import-error').textContent()}`);
+      await preview.click();
+      await restored.reload();
+      assert.equal(await restored.locator('#total-count').innerText(), '390');
+      assert.deepEqual(await restored.evaluate(k => JSON.parse(localStorage.getItem(k)), key), largeRegistry);
+    } finally {
+      await Promise.all([source.close(), target.close()]);
+    }
   }
   assert.deepEqual(errors, [], 'Unexpected browser JavaScript errors');
   console.log('OK: desktop/mobile pages, CRUD, human review, persistence, safe JSON import/restore, XSS text, tab conflicts, quota/blocked/corrupt storage, accessible concept controls.');

@@ -6,6 +6,9 @@ export const MAX_FINDINGS = 500;
 export const PIPELINES = ['PDF Scan', 'IFC Deep Check'];
 export const SEVERITIES = ['critical', 'high', 'medium', 'low'];
 export const STATUSES = ['draft', 'confirmed', 'resolved', 'dismissed'];
+const MAX_REGISTRY_LENGTH = 3_000_000;
+// UTF-8 bytes and indentation can make a v1 archive larger than its compact registry.
+const MAX_ARCHIVE_BYTES = 12_000_000;
 const EVENTS = ['created', 'updated', 'confirmed', 'resolved', 'dismissed', 'reopened'];
 const FIELDS = ['title', 'project', 'pipeline', 'severity', 'owner', 'sourceFile', 'revision', 'excerpt', 'location'];
 
@@ -125,8 +128,7 @@ function reviewValue(value, required) {
   requireThat(value && typeof value === 'object', 'Некорректное подтверждение.');
   return { by: text(value.by, 'Проверяющий', 160), at: timestamp(value.at), note: text(value.note ?? '', 'Комментарий', 2000, true) };
 }
-export function parseRegistry(raw) {
-  requireThat(typeof raw === 'string' && raw.length <= 3_000_000, 'Размер JSON превышает 3 МБ.');
+function parseRegistryJson(raw) {
   let value;
   try { value = JSON.parse(raw); } catch { throw new RegistryError('Файл не является корректным JSON.'); }
   requireThat(value && value.schemaVersion === SCHEMA_VERSION, 'Неподдерживаемая версия реестра. Нужна schemaVersion: 1.');
@@ -152,6 +154,20 @@ export function parseRegistry(raw) {
     return record;
   });
   return { schemaVersion: SCHEMA_VERSION, updatedAt: timestamp(value.updatedAt), findings };
+}
+function checkCompactSize(raw) {
+  requireThat(typeof raw === 'string' && raw.length <= MAX_REGISTRY_LENGTH,
+    'Реестр в компактном JSON превышает 3 000 000 кодовых единиц UTF-16.');
+}
+export function parseRegistry(raw) {
+  checkCompactSize(raw);
+  return parseRegistryJson(raw);
+}
+export async function readRegistryFile(file) {
+  requireThat(file.size <= MAX_ARCHIVE_BYTES, 'Размер файла JSON превышает 12 МБ.');
+  const registry = parseRegistryJson(await file.text());
+  checkCompactSize(JSON.stringify(registry));
+  return registry;
 }
 export function replaceFinding(registry, finding, now = new Date().toISOString()) {
   const exists = registry.findings.some(f => f.id === finding.id);
