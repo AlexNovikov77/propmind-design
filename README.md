@@ -4,11 +4,17 @@
 
 **Track a room-related finding, its source, human review and decision history.**
 
+[Открыть реестр / Live pilot](https://alexnovikov77.github.io/propmind-design/evidence/) · [FM-01: повторные заявки / Repeat requests](docs/REPEAT_REQUEST_DEMO.md) · [Как цитировать / Cite](docs/CITING.md)
+
+**Какие две из трёх заявок о шуме вентиляции стоит проверить вместе?** В сценарии FM-01 сравните агрегаты, зафиксируйте решение и проверьте, как оно изменится при неполных данных. Три вымышленные заявки открываются сразу, в памяти вкладки. На Pages доступна только опубликованная версия; если кнопки «Разобрать три учебные заявки» нет, запустите [версию сценария локально](docs/REPEAT_REQUEST_DEMO.md).
+
 Публичный ручной UI-пилот для технических заказчиков, BIM-координаторов и управляющих объектами. Создайте замечание по PDF или IFC, укажите ревизию и координаты, подтвердите учебную запись и перенесите реестр через JSON. Без регистрации; данные остаются в браузере.
 
 [Демо помещения 706 / Room 706 walkthrough](docs/DEMO.md) · [English quick start](#english-quick-start) · [Архитектура / Architecture](docs/ARCHITECTURE.md) · [Как участвовать / Contributing](CONTRIBUTING.md)
 
 [План видимости и обратной связи](docs/COMMUNITY.md) описывает дальнейшие действия после приёмки и публикации.
+
+[Канал PropMind в Telegram](https://t.me/propmind_updates) — практические разборы реестра, учебные шаблоны и обсуждение рабочего процесса.
 
 ![Real UI: room 706 finding, human review and return to draft after revision / Реальный UI: замечание по помещению 706 и повторная проверка](docs/media/room-706.gif)
 
@@ -24,22 +30,22 @@ cd propmind-design
 python3 scripts/serve.py
 ```
 
-Откройте **http://127.0.0.1:8080/propmind-design/evidence/**. Для запуска достаточно Python 3.10+ и современного браузера; Node.js 22+ нужен для проверок разработчика. Для этой подготовленной редакции до merge переключитесь на ветку `docs/product-citation-20261020`.
+Откройте **http://127.0.0.1:8080/propmind-design/evidence/**. Для запуска достаточно Python 3.10+ и современного браузера; Node.js 22+ нужен для проверок разработчика.
 
 1. Создайте учебное замечание «[ДЕМО] Помещение 706 — не указано назначение».
 2. Заполните источник, ревизию и область по [готовому сценарию](docs/DEMO.md).
 3. Подтвердите учебную запись, затем измените её: она вернётся на проверку с сохранением истории.
 4. Нажмите **Экспорт JSON** — получите переносимый реестр с доказательствами и решениями.
 
-[Версия на GitHub Pages](https://alexnovikov77.github.io/propmind-design/evidence/) соответствует опубликованному `main`; содержание этого PR доступно локально до его приёмки. Сценарий не требует регистрации, рабочего доступа к CRM или клиентских документов.
+[Демо на GitHub Pages](https://alexnovikov77.github.io/propmind-design/evidence/) не требует регистрации, рабочего доступа к CRM или клиентских документов. Для задачи эксплуатации попробуйте [ручную сверку повторных обращений](docs/REPEAT_REQUEST_DEMO.md): сравните три учебных заявки и сохраните решение с источником.
 
 ## English quick start
 
 PropMind is a real-estate lifecycle platform in development. This public repository provides a **manual Evidence Register pilot**: record a finding, a PDF page/region or an IFC element ID, source revision, reviewer and decision history. The current UI is in Russian; the [bilingual room walkthrough](docs/DEMO.md) maps the controls to English.
 
-Run the three commands above and open **http://127.0.0.1:8080/propmind-design/evidence/**. Python 3.10+ is sufficient to serve the UI; Node.js 22+ is only needed for developer checks. To reproduce this proposed revision before merge, check out `docs/product-citation-20261020`.
+[Open the live demo](https://alexnovikov77.github.io/propmind-design/evidence/) or run the three commands above and open **http://127.0.0.1:8080/propmind-design/evidence/**. Python 3.10+ is sufficient to serve the UI; Node.js 22+ is only needed for developer checks. For facility management, try the [repeat-request exercise](docs/REPEAT_REQUEST_DEMO.md).
 
-Try a synthetic room-706 finding, review it, change its content and export JSON. The change returns the reviewed finding to draft while retaining its history. The pilot stores data in the current browser's localStorage. It does not upload source documents, parse PDF/IFC, authenticate reviewers or provide shared team storage. Keep customer documents, personal data and credentials out of public Issues and examples.
+Try a synthetic room-706 finding, review it, change its content and export JSON. The change returns the reviewed finding to draft while retaining its history. The regular registry uses localStorage. FM-01 opens three fictional requests in memory only; reload to reset. It does not upload source documents, parse PDF/IFC, authenticate reviewers or provide shared team storage. Keep customer documents, personal data and credentials out of public Issues and examples.
 
 **Reuse:** no public software license has been granted for this repository. Public visibility and citation do not grant permission to reuse or redistribute the code; contact the owner before reuse. [Citation instructions](docs/CITING.md) identify the author and exact revision.
 
@@ -75,7 +81,7 @@ If this workflow is useful, a GitHub star helps you bookmark the project. More u
 | Мобильный концепт | /concepts/liquid-glass/ | Сохранённый макет от 5 июля: смена, заработок, сводка руководителя |
 | Концепт Битрикс24 | /b24/ | Канбан, Гант, задача и планируемые сценарии автоматизации |
 
-После публикации главная будет доступна по стандартному адресу [GitHub Pages](https://alexnovikov77.github.io/propmind-design/). Пока изменения не перенесены в main, опубликованная страница может показывать прежнюю версию.
+[Главная страница PropMind](https://alexnovikov77.github.io/propmind-design/) открывает реестр и оба UI-концепта.
 
 ## Запуск
 

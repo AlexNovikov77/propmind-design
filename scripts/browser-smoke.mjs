@@ -98,6 +98,55 @@ try {
   await page.locator('#confirm-import').click();
   assert.equal(await page.locator('#total-count').innerText(), '3');
 
+  // FM-01 must work without reading or replacing either localStorage slot.
+  const snapshot = () => page.evaluate(() => JSON.stringify({ ...localStorage }));
+  const initialStorage = await snapshot();
+  for (const width of [1440, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.locator('#open-repeat').click();
+    await visible(page.locator('#repeat-demo'));
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+    assert.equal(await page.locator('#import-json').isVisible(), false);
+    const request = page.getByRole('button', { name: /DEMO-127/ });
+    await request.click();
+    await page.locator('#reviewer').fill('Демо');
+    await page.locator('#review-note').fill('Сверить с DEMO-101');
+    await page.getByRole('button', { name: 'Подтвердить', exact: true }).click();
+    await visible(page.locator('#detail-content .status-confirmed'));
+    await closeDetail();
+    const ready = page.waitForEvent('download');
+    await page.locator('#export-json').click();
+    const file = await ready;
+    const records = JSON.parse(await readFile(await file.path(), 'utf8')).findings;
+    assert.deepEqual(records.map(r => r.id), ['DEMO-101', 'DEMO-127', 'DEMO-129']);
+    assert.equal(records[1].review.note, 'Сверить с DEMO-101');
+    await request.click();
+    await page.locator('#edit-finding').click();
+    await page.locator('[name=excerpt]').fill(records[1].excerpt.replace('DEMO-AHU-01', ''));
+    await page.getByRole('button', { name: 'Сохранить замечание', exact: true }).click();
+    await request.click();
+    await visible(page.locator('#detail-content .status-draft'));
+    await page.locator('#detail-dialog summary').click();
+    await visible(page.locator('#history-list'));
+    assert.match(await page.locator('#history-list').innerText(), /Сверить с DEMO-101/);
+    await closeDetail();
+    const revised = page.waitForEvent('download');
+    await page.locator('#export-json').click();
+    const revisedFile = await revised;
+    const after = JSON.parse(await readFile(await revisedFile.path(), 'utf8')).findings;
+    assert.equal(after.length, 3);
+    assert.deepEqual([after[0], after[2]], [records[0], records[2]]);
+    assert.equal(after[1].status, 'draft');
+    assert.equal(after[1].review, null);
+    assert.equal(after[1].history.at(-2).note, records[1].review.note);
+    await page.reload();
+    assert.equal(await page.locator('#draft-count').innerText(), '3');
+    assert.equal(await snapshot(), initialStorage);
+    await page.locator('#repeat-demo a').click();
+    await visible(page.getByRole('button', { name: updatedTitle, exact: true }));
+  }
+  await page.setViewportSize({ width: 1440, height: 1000 });
+
   // A stale second tab must not overwrite the first tab's change.
   const second = await context.newPage();
   await second.goto(base + 'evidence/');
@@ -155,6 +204,9 @@ try {
     await visible(tab.locator('#notice.error'));
     assert.equal(await tab.locator('#add-finding').isDisabled(), true);
     if (mode === 'corrupt') assert.equal(await tab.evaluate(k => localStorage.getItem(k), key), 'CORRUPT-ORIGINAL');
+    await tab.goto(base + 'evidence/?demo=fm-01');
+    await visible(tab.getByRole('button', { name: /DEMO-127/ }));
+    assert.equal(await tab.locator('#notice.error').count(), 0);
     await isolated.close();
   }
   assert.deepEqual(errors, [], 'Unexpected browser JavaScript errors');

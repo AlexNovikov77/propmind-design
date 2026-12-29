@@ -3,8 +3,10 @@ import {
   transitionFinding, evidenceGaps, replaceFinding, parseRegistry,
   saveRegistry, importRegistry, filterFindings,
 } from './registry.mjs';
+import { repeatDemoStorage } from './repeat-demo.mjs';
 
 const $ = id => document.getElementById(id);
+const repeatDemo = new URLSearchParams(location.search).get('demo') === 'fm-01';
 const form = $('finding-form');
 const severityLabels = { critical: 'Критическая', high: 'Высокая', medium: 'Средняя', low: 'Низкая' };
 const statusLabels = { draft: 'Черновик', confirmed: 'Подтверждено', resolved: 'Устранено', dismissed: 'Отклонено' };
@@ -46,8 +48,15 @@ function persist(next) {
   storedSnapshot = storage.getItem(STORAGE_KEY);
   render();
 }
+if (repeatDemo) {
+  for (const id of ['local-note', 'add-finding', 'empty-add', 'import-json']) $(id).hidden = true;
+  $('repeat-demo').hidden = false;
+  document.title = 'FM-01 · Повторные заявки — PropMind';
+  document.querySelector('.page-heading h1').textContent = 'Повторные заявки';
+  document.querySelector('.page-heading .intro').textContent = 'Ручная проверка · Обычный реестр и его резервная копия не используются.';
+}
 try {
-  storage = window.localStorage;
+  storage = repeatDemo ? repeatDemoStorage() : window.localStorage;
   storedSnapshot = storage.getItem(STORAGE_KEY);
   if (storedSnapshot !== null) state = parseRegistry(storedSnapshot);
 } catch (error) {
@@ -79,7 +88,7 @@ function render() {
     const open = el('button', record.title, 'link-button');
     open.type = 'button';
     open.addEventListener('click', () => showDetail(record.id));
-    titleCell.append(open, el('span', record.project, 'sub'));
+    titleCell.append(open, el('span', repeatDemo ? record.excerpt : record.project, 'sub'));
     const sourceCell = el('td', record.pipeline);
     sourceCell.append(el('span', record.sourceFile || 'Источник не указан', 'sub'), el('span', record.pipeline === 'PDF Scan' ? `Стр. ${record.location.page ?? '—'}` : record.location.globalId || 'GlobalId не указан', 'sub'));
     const severityCell = el('td');
@@ -152,7 +161,8 @@ form.addEventListener('submit', event => {
     resetFilters(record.pipeline);
     render();
     $('finding-dialog').close();
-    message(old && old.status !== record.status ? 'Изменения сохранены. Запись возвращена в черновик для повторного подтверждения.' : 'Замечание сохранено в этом браузере.');
+    const saved = repeatDemo ? 'Изменения сохранены до перезагрузки страницы.' : 'Замечание сохранено в этом браузере.';
+    message(old && old.status !== record.status ? 'Изменения сохранены. Запись возвращена в черновик для повторного подтверждения.' : saved);
   } catch (error) { formError('finding-error', error); }
 });
 form.elements.pipeline.addEventListener('change', updateLocationFields);
@@ -217,7 +227,8 @@ function download(raw) {
   const blob = new Blob([raw], { type: 'application/json;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const link = el('a');
-  link.href = url; link.download = `propmind-evidence-${new Date().toISOString().slice(0, 10)}.json`;
+  link.href = url;
+  link.download = repeatDemo ? 'propmind-evidence-FM-01.json' : `propmind-evidence-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.append(link); link.click(); link.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
@@ -283,10 +294,10 @@ $('add-examples').addEventListener('click', () => {
     resetFilters(); render(); message('Добавлены два учебных примера. Это вымышленные записи, их можно отклонить с комментарием.');
   } catch (error) { message(error.message, true); }
 });
-window.addEventListener('storage', event => {
+if (!repeatDemo) window.addEventListener('storage', event => {
   if (event.key === STORAGE_KEY && event.newValue !== storedSnapshot) message('Реестр изменён в другой вкладке. Обновите страницу перед редактированием.', true);
 });
-const selectedPipeline = new URLSearchParams(location.search).get('pipeline');
+const selectedPipeline = !repeatDemo && new URLSearchParams(location.search).get('pipeline');
 if (selectedPipeline === 'pdf') $('pipeline-filter').value = 'PDF Scan';
 if (selectedPipeline === 'ifc') $('pipeline-filter').value = 'IFC Deep Check';
 render();
