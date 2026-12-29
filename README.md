@@ -4,6 +4,10 @@
 
 **Track a room-related finding, its source, human review and decision history.**
 
+[Открыть реестр / Live pilot](https://alexnovikov77.github.io/propmind-design/evidence/) · [FM-01: повторные заявки / Repeat requests](docs/REPEAT_REQUEST_DEMO.md) · [Как цитировать / Cite](docs/CITING.md)
+
+**Какие две из трёх заявок о шуме вентиляции стоит проверить вместе?** В сценарии FM-01 сравните агрегаты, зафиксируйте решение и проверьте, как оно изменится при неполных данных. Три вымышленные заявки открываются сразу, в памяти вкладки. На Pages доступна только опубликованная версия; если кнопки «Разобрать три учебные заявки» нет, запустите [версию сценария локально](docs/REPEAT_REQUEST_DEMO.md).
+
 Публичный ручной UI-пилот для технических заказчиков, BIM-координаторов и управляющих объектами. Создайте замечание по PDF или IFC, укажите ревизию и координаты, подтвердите учебную запись и перенесите реестр через JSON. Без регистрации; данные остаются в браузере.
 
 [Демо помещения 706 / Room 706 walkthrough](docs/DEMO.md) · [English quick start](#english-quick-start) · [Архитектура / Architecture](docs/ARCHITECTURE.md) · [Как участвовать / Contributing](CONTRIBUTING.md)
@@ -41,7 +45,7 @@ PropMind is a real-estate lifecycle platform in development. This public reposit
 
 [Open the live demo](https://alexnovikov77.github.io/propmind-design/evidence/) or run the three commands above and open **http://127.0.0.1:8080/propmind-design/evidence/**. Python 3.10+ is sufficient to serve the UI; Node.js 22+ is only needed for developer checks. For facility management, try the [repeat-request exercise](docs/REPEAT_REQUEST_DEMO.md).
 
-Try a synthetic room-706 finding, review it, change its content and export JSON. The change returns the reviewed finding to draft while retaining its history. The pilot stores data in the current browser's localStorage. It does not upload source documents, parse PDF/IFC, authenticate reviewers or provide shared team storage. Keep customer documents, personal data and credentials out of public Issues and examples.
+Try a synthetic room-706 finding, review it, change its content and export JSON. The change returns the reviewed finding to draft while retaining its history. The regular registry uses localStorage. FM-01 opens three fictional requests in memory only; reload to reset. It does not upload source documents, parse PDF/IFC, authenticate reviewers or provide shared team storage. Keep customer documents, personal data and credentials out of public Issues and examples.
 
 **Reuse:** no public software license has been granted for this repository. Public visibility and citation do not grant permission to reuse or redistribute the code; contact the owner before reuse. [Citation instructions](docs/CITING.md) identify the author and exact revision.
 

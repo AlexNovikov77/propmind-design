@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { repeatDemoStorage } from '../assets/repeat-demo.mjs';
 import {
   STORAGE_KEY, BACKUP_KEY, emptyRegistry, createFinding, editFinding,
   transitionFinding, evidenceGaps, replaceFinding, parseRegistry,
@@ -21,6 +22,30 @@ function memoryStorage(failKey = '') {
   return { values, getItem: key => values.get(key) ?? null, setItem(key, value) { if (key === failKey) throw new Error('QuotaExceededError'); values.set(key, value); } };
 }
 
+test('FM-01: independent drafts, traceable review and reset after an asset edit', () => {
+  const storage = repeatDemoStorage();
+  const initial = parseRegistry(storage.getItem(STORAGE_KEY));
+  const [first, repeat, other] = initial.findings;
+  assert.deepEqual(initial.findings.map(f => [f.id, f.status, f.location.y]), [
+    ['DEMO-101', 'draft', 20], ['DEMO-127', 'draft', 35], ['DEMO-129', 'draft', 50],
+  ]);
+  assert.match(first.excerpt, /03\.11\.2026 · DEMO-AHU-01/);
+  assert.match(repeat.excerpt, /06\.11\.2026 · DEMO-AHU-01/);
+  assert.match(other.excerpt, /06\.11\.2026 · DEMO-AHU-02/);
+  const note = 'Кандидат на повтор DEMO-101';
+  const checked = transitionFinding(repeat, 'confirmed', { actor: 'Демо', note });
+  saveRegistry(storage, replaceFinding(initial, checked));
+  const exported = parseRegistry(storage.getItem(STORAGE_KEY));
+  assert.equal(exported.findings[1].review.note, note);
+  const edited = editFinding(exported.findings[1], { ...repeat, excerpt: repeat.excerpt.replace('DEMO-AHU-01', '') });
+  saveRegistry(storage, replaceFinding(exported, edited));
+  const result = parseRegistry(storage.getItem(STORAGE_KEY));
+  assert.deepEqual(result.findings, [first, edited, other]);
+  assert.equal(edited.status, 'draft');
+  assert.equal(edited.review, null);
+  assert.equal(edited.history.at(-2).note, note);
+  assert.deepEqual(parseRegistry(repeatDemoStorage().getItem(STORAGE_KEY)), initial);
+});
 test('draft permits incomplete evidence without inventing coordinates', () => {
   const record = finding({ sourceFile: '', revision: '', owner: '', excerpt: '', location: {} });
   assert.equal(record.status, 'draft');

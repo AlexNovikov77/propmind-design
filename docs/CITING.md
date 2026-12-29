@@ -10,6 +10,12 @@
 
 ## Указать точный commit
 
+Для [FM-01](REPEAT_REQUEST_DEMO.md) укажите также код сценария, что проверялось и результат. В локальной копии используйте `git rev-parse HEAD`. Подставьте полный SHA в оба поля ниже и дату фактического обращения:
+
+> Novikov, A. PropMind: public UI pilot and Evidence Register. FM-01: Repeat HVAC requests (synthetic, manual review). Commit FULL_SHA. https://github.com/AlexNovikov77/propmind-design/blob/FULL_SHA/docs/REPEAT_REQUEST_DEMO.md (accessed YYYY-MM-DD).
+
+Для FM-01 до слияния указывайте SHA из PR, где сценарий действительно проверен. Ссылка на Pages может вести на другую версию.
+
 В статье, исследовании или презентации укажите автора, название, репозиторий, полный SHA использованной версии и дату обращения. Не используйте движущуюся ветку main как единственное указание версии.
 
 Пример для уже существующей базы UI:
