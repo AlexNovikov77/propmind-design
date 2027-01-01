@@ -1,0 +1,126 @@
+﻿step,global_id,ifc_class,ifc_name,ifc_serial,cobie_row,component,cobie_space,cobie_serial,serial_occurrences,check
+47131,221cXITd58Levm6cfe2TIz,IfcFlowMovingDevice,M_Inline Pump - Circulator:3.9 LPS - 0.8 Meter Head:3.9 LPS - 0.8 Meter Head:550094,SerialNumber,116,Inline Pump-2,A205,GDL598624,1,ID_MATCH
+67710,2f8GAP3Wb6_RpjhBiN7Zoq,IfcFlowTerminal,M_Refrigerator:850 x 760mm:850 x 760mm:575374,SerialNumber,160,Refrigerator-2,A103,DTR4020,1,ID_MATCH
+67786,1K7eM1Qof1dOc9$mY9I4Cj,IfcFlowTerminal,M_Refrigerator:850 x 760mm:850 x 760mm:575375,SerialNumber,159,Refrigerator-1,B103,DTR4019,1,ID_MATCH
+72376,29iJ3Qorb7pw3KGs9fdkw3,IfcFlowTerminal,M_Sconce Light - Sphere:100W - 120V:100W - 120V:575376,SerialNumber,125,Light Fixture Type A-3,A101,LJI98233,1,ID_MATCH
+72468,1K7eM1Qof1dOc9$mY9I4Cm,IfcFlowTerminal,M_Sconce Light - Sphere:100W - 120V:100W - 120V:575378,SerialNumber,123,Light Fixture Type A-1,B101,LJI98231,1,ID_MATCH
+76736,09LXvibln0YPNmPO49mD6k,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575380,SerialNumber,131,Light Fixture Type B-3,A102,SER4570,1,ID_MATCH
+76824,1K7eM1Qof1dOc9$mY9I4Cq,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575382,SerialNumber,130,Light Fixture Type B-2,B102,SER4569,1,ID_MATCH
+76861,1K7eM1Qof1dOc9$mY9I4Cr,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575383,SerialNumber,129,Light Fixture Type B-1,B202,SER4568,1,ID_MATCH
+76898,1K7eM1Qof1dOc9$mY9I4Cx,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575385,SerialNumber,133,Light Fixture Type B-5,A203,SER4572,1,ID_MATCH
+76935,1K7eM1Qof1dOc9$mY9I4Cu,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575386,SerialNumber,132,Light Fixture Type B-4,A202,SER4571,1,ID_MATCH
+76972,1K7eM1Qof1dOc9$mY9I4Cv,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575387,SerialNumber,136,Light Fixture Type B-8,B203,SER4575,1,ID_MATCH
+77009,1K7eM1Qof1dOc9$mY9I4C_,IfcFlowTerminal,M_Sconce Light - Sphere:100W - 120V:100W - 120V:575388,SerialNumber,128,Light Fixture Type A-6,A204,LJI98236,1,ID_MATCH
+77046,1K7eM1Qof1dOc9$mY9I4Cy,IfcFlowTerminal,M_Sconce Light - Sphere:100W - 120V:100W - 120V:575390,SerialNumber,127,Light Fixture Type A-5,B204,LJI98235,1,ID_MATCH
+77098,1BZbxAG8L6z9EEpSZfugOW,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575392,SerialNumber,183,Single Pole Switch-8,A202,KJH991,1,ID_MATCH
+77173,1K7eM1Qof1dOc9$mY9I4C0,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575394,SerialNumber,176,Single Pole Switch-14,B203,KJH997,1,ID_MATCH
+77208,1K7eM1Qof1dOc9$mY9I4C6,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575396,SerialNumber,172,Single Pole Switch-10,B204,KJH993,1,ID_MATCH
+77243,1K7eM1Qof1dOc9$mY9I4C4,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575398,SerialNumber,174,Single Pole Switch-12,A204,KJH995,1,ID_MATCH
+77278,1K7eM1Qof1dOc9$mY9I4CA,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575400,SerialNumber,171,Single Pole Switch-1,B202,KJH984,1,ID_MATCH
+77313,1K7eM1Qof1dOc9$mY9I4C8,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575402,SerialNumber,184,Single Pole Switch-9,A203,KJH992,1,ID_MATCH
+77363,2IG0VrX6zB1x1jfqawxCAz,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575405,SerialNumber,90,Duplex Receptacle-32,A202,BJFHF4598,1,ID_MATCH
+77438,1K7eM1Qof1dOc9$mY9I4CC,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575406,SerialNumber,91,Duplex Receptacle-33,A202,BJFHF4599,1,ID_MATCH
+77473,1K7eM1Qof1dOc9$mY9I4CD,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575407,SerialNumber,92,Duplex Receptacle-34,A202,BJFHF4600,1,ID_MATCH
+77508,1K7eM1Qof1dOc9$mY9I4CJ,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575409,SerialNumber,93,Duplex Receptacle-35,A202,BJFHF4601,1,ID_MATCH
+77543,1K7eM1Qof1dOc9$mY9I4CG,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575410,SerialNumber,101,Duplex Receptacle-42,A204,BJFHF4608,1,ID_MATCH
+77578,1K7eM1Qof1dOc9$mY9I4CP,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575419,SerialNumber,97,Duplex Receptacle-39,B204,BJFHF4605,1,ID_MATCH
+77613,1K7eM1Qof1dOc9$mY9I4CS,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575422,SerialNumber,104,Duplex Receptacle-45,B203,BJFHF4611,1,ID_MATCH
+77648,1K7eM1Qof1dOc9$mY9I4DY,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575424,SerialNumber,105,Duplex Receptacle-46,B203,BJFHF4612,1,ID_MATCH
+77683,1K7eM1Qof1dOc9$mY9I4DZ,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575425,SerialNumber,106,Duplex Receptacle-47,B203,BJFHF4613,1,ID_MATCH
+77718,1K7eM1Qof1dOc9$mY9I4DW,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575426,SerialNumber,99,Duplex Receptacle-40,B201,BJFHF4606,1,ID_MATCH
+77753,1K7eM1Qof1dOc9$mY9I4Dc,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575428,SerialNumber,100,Duplex Receptacle-41,B201,BJFHF4607,1,ID_MATCH
+77788,1K7eM1Qof1dOc9$mY9I4Da,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575430,SerialNumber,102,Duplex Receptacle-43,A201,BJFHF4609,1,ID_MATCH
+77823,1K7eM1Qof1dOc9$mY9I4Dg,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575432,SerialNumber,103,Duplex Receptacle-44,A201,BJFHF4610,1,ID_MATCH
+77858,1K7eM1Qof1dOc9$mY9I4De,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575434,SerialNumber,94,Duplex Receptacle-36,A203,BJFHF4602,1,ID_MATCH
+77893,1K7eM1Qof1dOc9$mY9I4Df,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575435,SerialNumber,95,Duplex Receptacle-37,A203,BJFHF4603,1,ID_MATCH
+77928,1K7eM1Qof1dOc9$mY9I4Dk,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575436,SerialNumber,65,Duplex Receptacle-1,B202,BJFHF4567,1,ID_MATCH
+77963,1K7eM1Qof1dOc9$mY9I4Di,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575438,SerialNumber,76,Duplex Receptacle-2,B202,BJFHF4568,1,ID_MATCH
+77998,1K7eM1Qof1dOc9$mY9I4Dj,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575439,SerialNumber,87,Duplex Receptacle-3,B202,BJFHF4569,1,ID_MATCH
+78033,1K7eM1Qof1dOc9$mY9I4Do,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575440,SerialNumber,96,Duplex Receptacle-38,A203,BJFHF4604,1,ID_MATCH
+78068,1K7eM1Qof1dOc9$mY9I4Dp,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575441,SerialNumber,98,Duplex Receptacle-4,B103,BJFHF4570,1,ID_MATCH
+78103,1K7eM1Qof1dOc9$mY9I4Dm,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575442,SerialNumber,69,Duplex Receptacle-13,B102,BJFHF4579,1,ID_MATCH
+78138,1K7eM1Qof1dOc9$mY9I4Ds,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575444,SerialNumber,70,Duplex Receptacle-14,B102,BJFHF4580,1,ID_MATCH
+78173,1K7eM1Qof1dOc9$mY9I4Dt,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575445,SerialNumber,71,Duplex Receptacle-15,B102,BJFHF4581,1,ID_MATCH
+78208,1K7eM1Qof1dOc9$mY9I4Dq,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575446,SerialNumber,66,Duplex Receptacle-10,B101,BJFHF4576,1,ID_MATCH
+78243,1K7eM1Qof1dOc9$mY9I4Dw,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575448,SerialNumber,67,Duplex Receptacle-11,B101,BJFHF4577,1,ID_MATCH
+78278,1K7eM1Qof1dOc9$mY9I4Dx,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575449,SerialNumber,79,Duplex Receptacle-22,B104,BJFHF4588,1,ID_MATCH
+78313,1K7eM1Qof1dOc9$mY9I4Dv,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575451,SerialNumber,80,Duplex Receptacle-23,B104,BJFHF4589,1,ID_MATCH
+78348,1K7eM1Qof1dOc9$mY9I4Dy,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575454,SerialNumber,88,Duplex Receptacle-30,A104,BJFHF4596,1,ID_MATCH
+78383,1K7eM1Qof1dOc9$mY9I4D2,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575456,SerialNumber,89,Duplex Receptacle-31,A104,BJFHF4597,1,ID_MATCH
+78418,1K7eM1Qof1dOc9$mY9I4D6,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575460,SerialNumber,107,Duplex Receptacle-5,B103,BJFHF4571,1,ID_MATCH
+78453,1K7eM1Qof1dOc9$mY9I4D4,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575462,SerialNumber,108,Duplex Receptacle-6,B103,BJFHF4572,1,ID_MATCH
+78488,1K7eM1Qof1dOc9$mY9I4DA,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575464,SerialNumber,72,Duplex Receptacle-16,A103,BJFHF4582,1,ID_MATCH
+78523,1K7eM1Qof1dOc9$mY9I4D8,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575466,SerialNumber,73,Duplex Receptacle-17,A103,BJFHF4583,1,ID_MATCH
+78558,1K7eM1Qof1dOc9$mY9I4DE,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575468,SerialNumber,74,Duplex Receptacle-18,A103,BJFHF4584,1,ID_MATCH
+78593,1K7eM1Qof1dOc9$mY9I4DF,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575469,SerialNumber,81,Duplex Receptacle-24,A102,BJFHF4590,1,ID_MATCH
+78628,1K7eM1Qof1dOc9$mY9I4DC,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575470,SerialNumber,82,Duplex Receptacle-25,A102,BJFHF4591,1,ID_MATCH
+78663,1K7eM1Qof1dOc9$mY9I4DD,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575471,SerialNumber,83,Duplex Receptacle-26,A102,BJFHF4592,1,ID_MATCH
+78698,1K7eM1Qof1dOc9$mY9I4DJ,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575473,SerialNumber,84,Duplex Receptacle-27,A101,BJFHF4593,1,ID_MATCH
+78733,1K7eM1Qof1dOc9$mY9I4DH,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575475,SerialNumber,85,Duplex Receptacle-28,A101,BJFHF4594,1,ID_MATCH
+78768,1K7eM1Qof1dOc9$mY9I4DM,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575476,SerialNumber,86,Duplex Receptacle-29,A101,BJFHF4595,1,ID_MATCH
+78803,1K7eM1Qof1dOc9$mY9I4DN,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575477,SerialNumber,68,Duplex Receptacle-12,B101,BJFHF4578,1,ID_MATCH
+78838,1K7eM1Qof1dOc9$mY9I4DK,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575478,SerialNumber,181,Single Pole Switch-6,A101,KJH989,1,ID_MATCH
+78884,0dJKPQcDL7OOA9T2YsJr1q,IfcFlowTerminal,M_Lighting and Appliance Panelboard - 208V MLO:400 A:Unit A Panelboard:575479,SerialNumber,140,Panelboard-2,A101,125NQ5633,1,ID_MATCH
+79017,1K7eM1Qof1dOc9$mY9I4DR,IfcFlowTerminal,M_Lighting and Appliance Panelboard - 208V MLO:400 A:Unit B Panelboard:575481,SerialNumber,139,Panelboard-1,B101,125NQ5632,1,ID_MATCH
+79106,1K7eM1Qof1dOc9$mY9I4DP,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575483,SerialNumber,180,Single Pole Switch-5,A102,KJH988,1,ID_MATCH
+79141,1K7eM1Qof1dOc9$mY9I4DU,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575484,SerialNumber,182,Single Pole Switch-7,A104,KJH990,1,ID_MATCH
+79176,1K7eM1Qof1dOc9$mY9I4DV,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575485,SerialNumber,179,Single Pole Switch-4,B104,KJH987,1,ID_MATCH
+79211,1K7eM1Qof1dOc9$mY9I4DS,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575486,SerialNumber,178,Single Pole Switch-3,B102,KJH986,1,ID_MATCH
+79246,1K7eM1Qof1dOc9$mY9I4DT,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575487,SerialNumber,177,Single Pole Switch-2,B101,KJH985,1,ID_MATCH
+79281,1K7eM1Qof1dOc9$mY9I4oY,IfcFlowTerminal,M_Sconce Light - Sphere:100W - 120V:100W - 120V:575488,SerialNumber,126,Light Fixture Type A-4,A104,LJI98234,1,ID_MATCH
+79318,1K7eM1Qof1dOc9$mY9I4oW,IfcFlowTerminal,M_Sconce Light - Sphere:100W - 120V:100W - 120V:575490,SerialNumber,124,Light Fixture Type A-2,B104,LJI98232,1,ID_MATCH
+80335,1KqYAj00bE8PYy0bzaxy9l,IfcFlowTerminal,M_Range:760 x 650mm:760 x 650mm:575492,SerialNumber,157,Range-1,B103,9874356,2,REPEATED_SERIAL
+80408,1K7eM1Qof1dOc9$mY9I4od,IfcFlowTerminal,M_Range:760 x 650mm:760 x 650mm:575493,SerialNumber,158,Range-2,A103,9874356,2,REPEATED_SERIAL
+80441,1K7eM1Qof1dOc9$mY9I4oa,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575494,SerialNumber,109,Duplex Receptacle-7,B103,BJFHF4573,1,ID_MATCH
+80476,1K7eM1Qof1dOc9$mY9I4ob,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:575495,SerialNumber,75,Duplex Receptacle-19,A103,BJFHF4585,1,ID_MATCH
+80511,1K7eM1Qof1dOc9$mY9I4op,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575505,SerialNumber,135,Light Fixture Type B-7,A105,SER4574,1,ID_MATCH
+80548,1K7eM1Qof1dOc9$mY9I4on,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575507,SerialNumber,175,Single Pole Switch-13,A201,KJH996,1,ID_MATCH
+80583,1K7eM1Qof1dOc9$mY9I4os,IfcFlowTerminal,M_Pendant Light - Hemisphere:150W - 120V:150W - 120V:575508,SerialNumber,134,Light Fixture Type B-6,B105,SER4573,1,ID_MATCH
+80620,1K7eM1Qof1dOc9$mY9I4oq,IfcFlowTerminal,M_Lighting Switches:Single Pole:Single Pole:575510,SerialNumber,173,Single Pole Switch-11,B201,KJH994,1,ID_MATCH
+93072,0mWc3NzQr1qee65Y$8GfjK,IfcFlowController,M_Ball Valve - 50-150 mm:50 mm:50 mm:578433,SerialNumber,,,,,0,NO_ID_MATCH
+97076,09MuOLFfP2PBERh1jIFpIW,IfcFlowController,M_Ball Valve - 50-150 mm:50 mm:50 mm:578607,SerialNumber,,,,,0,NO_ID_MATCH
+100851,2lNhgfRZ1DQuhMBHCrJyWK,IfcFlowController,M_Ball Valve - 50-150 mm:50 mm:50 mm:579237,SerialNumber,,,,,0,NO_ID_MATCH
+100891,2lNhgfRZ1DQuhMBHCrJyWD,IfcFlowController,M_Ball Valve - 50-150 mm:50 mm:50 mm:579260,SerialNumber,,,,,0,NO_ID_MATCH
+107683,2$dTH4D0v6UvzO4e0uyqX5,IfcFlowMovingDevice,M_Inline Pump - Circulator:3.9 LPS - 0.8 Meter Head:3.9 LPS - 0.8 Meter Head:580717,SerialNumber,115,Inline Pump-1,B205,GDL598623,1,ID_MATCH
+116851,3YwYaskHb9bvjoDfW05AdE,IfcFlowTerminal,M_Shower Stall - Rectangular:865 mmx815 mm - Private:865 mmx815 mm - Private:582914,SerialNumber,162,Shower Stall-2,A104,LJIL39956,1,ID_MATCH
+118498,02A38ateT5NgmAdzUlg9_5,IfcFlowTerminal,M_Water Closet - Flush Tank:Private - 6.1 Lpf:Private - 6.1 Lpf:582915,SerialNumber,209,Toilet-2,A104,98R45F6,1,ID_MATCH
+120371,1uhDdJFhH79efaAOyK3eAf,IfcFlowTerminal,M_Lavatory - Oval:535 mmx485 mm - Private:535 mmx485 mm - Private:582916,SerialNumber,188,Sink Type B-2,A104,7396HUJI10,1,ID_MATCH
+120465,2h405XijT83A$BX7w5ki4p,IfcFlowTerminal,M_Shower Stall - Rectangular:865 mmx815 mm - Private:865 mmx815 mm - Private:582917,SerialNumber,161,Shower Stall-1,B104,LJIL39955,1,ID_MATCH
+120501,2h405XijT83A$BX7w5ki4m,IfcFlowTerminal,M_Water Closet - Flush Tank:Private - 6.1 Lpf:Private - 6.1 Lpf:582918,SerialNumber,208,Toilet-1,B104,98R45F5,1,ID_MATCH
+120537,2h405XijT83A$BX7w5ki4n,IfcFlowTerminal,M_Lavatory - Oval:535 mmx485 mm - Private:535 mmx485 mm - Private:582919,SerialNumber,187,Sink Type B-1,B104,7396HUJI9,1,ID_MATCH
+124829,37TXYoMojAaPHjgvmWpTIt,IfcFlowTerminal,M_Sink - Island - Single:455 mmx455 mm - Private:455 mmx455 mm - Private:582920,SerialNumber,186,Sink Type A-2,A103,974GI73,1,ID_MATCH
+124913,2h405XijT83A$BX7w5ki4y,IfcFlowTerminal,M_Sink - Island - Single:455 mmx455 mm - Private:455 mmx455 mm - Private:582922,SerialNumber,185,Sink Type A-1,B103,974GI72,1,ID_MATCH
+125949,1YLPoi73z0fvdanmaXQreg,IfcFlowTerminal,M_Bath Tub:1525 mmx760 mm - Private:1525 mmx760 mm - Private:582924,SerialNumber,3,Bath/Shower-2,A204,VACA690,1,ID_MATCH
+126034,2h405XijT83A$BX7w5ki4x,IfcFlowTerminal,M_Water Closet - Flush Tank:Private - 6.1 Lpf:Private - 6.1 Lpf:582925,SerialNumber,211,Toilet-4,A204,98R45F8,1,ID_MATCH
+127865,0Pz783AEDBOhI4t6HcCeBV,IfcFlowTerminal,M_Lavatory - Oval:650 mmx485 mm - Private:650 mmx485 mm - Private:582926,SerialNumber,191,Sink Type C-3,A204,985F48,1,ID_MATCH
+127956,2h405XijT83A$BX7w5ki4v,IfcFlowTerminal,M_Lavatory - Oval:650 mmx485 mm - Private:650 mmx485 mm - Private:582927,SerialNumber,192,Sink Type C-4,A204,985F49,1,ID_MATCH
+127991,2h405XijT83A$BX7w5ki4c,IfcFlowTerminal,M_Lavatory - Oval:650 mmx485 mm - Private:650 mmx485 mm - Private:582928,SerialNumber,189,Sink Type C-1,B204,985F46,1,ID_MATCH
+128026,2h405XijT83A$BX7w5ki4d,IfcFlowTerminal,M_Lavatory - Oval:650 mmx485 mm - Private:650 mmx485 mm - Private:582929,SerialNumber,190,Sink Type C-2,B204,985F47,1,ID_MATCH
+128061,2h405XijT83A$BX7w5ki4a,IfcFlowTerminal,M_Water Closet - Flush Tank:Private - 6.1 Lpf:Private - 6.1 Lpf:582930,SerialNumber,210,Toilet-3,B204,98R45F7,1,ID_MATCH
+128097,2h405XijT83A$BX7w5ki4b,IfcFlowTerminal,M_Bath Tub:1525 mmx760 mm - Private:1525 mmx760 mm - Private:582931,SerialNumber,2,Bath/Shower-1,B204,VACA689,1,ID_MATCH
+214389,26ty8B$lz1swFlcL0yiXHe,IfcFlowController,M_Backflow Preventer_ DCW to Hydronic Supply_15-50 mm_:25 mm:25 mm:591225,SerialNumber,,,,,0,NO_ID_MATCH
+226736,2C96hP40rDfhbyo7cW92Jn,IfcFlowController,M_Backflow Preventer_ DCW to Hydronic Supply_15-50 mm_:25 mm:25 mm:593194,SerialNumber,,,,,0,NO_ID_MATCH
+228883,2gWwY8cwDExg6tt0HBFvQn,IfcFlowController,M_Backflow Preventer_ DCW to Hydronic Supply_15-50 mm_:25 mm:25 mm:593973,SerialNumber,,,,,0,NO_ID_MATCH
+229111,2gWwY8cwDExg6tt0HBFvPM,IfcFlowController,M_Backflow Preventer_ DCW to Hydronic Supply_15-50 mm_:25 mm:25 mm:594130,SerialNumber,,,,,0,NO_ID_MATCH
+276835,3RBA0TgZf479N6ijjYOyFM,IfcFlowMovingDevice,M_Centrifugal Fan -  Rooftop  - Upblast:991-1905 LPS:991-1905 LPS:602113,SerialNumber,112,Exhaust Fan-1,R301,DGRF43679,1,ID_MATCH
+278648,1IsRfR0mPFRvgUDp4w57dD,IfcFlowMovingDevice,M_Centrifugal Fan -  Rooftop  - Upblast:991-1905 LPS:991-1905 LPS:602396,SerialNumber,113,Exhaust Fan-2,R301,DGRF43680,1,ID_MATCH
+289155,3ffkyt4A92pAkW8PI4iuU$,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:606293,SerialNumber,77,Duplex Receptacle-20,A103,BJFHF4586,1,ID_MATCH
+289190,3ffkyt4A92pAkW8PI4iuUP,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:606323,SerialNumber,110,Duplex Receptacle-8,B103,BJFHF4574,1,ID_MATCH
+299989,1d7reBWpf0fORIZse0_foY,IfcFlowController,M_Smoke Detector:Smoke Detector:Smoke Detector:610280,SerialNumber,197,Smoke Detector-3,A101,987530700,6,REPEATED_SERIAL
+300065,1l2cgO2D5FS9t6u8i4Cve3,IfcFlowController,M_Smoke Detector:Smoke Detector:Smoke Detector:610319,SerialNumber,199,Smoke Detector-5,A203,987530700,6,REPEATED_SERIAL
+300099,1l2cgO2D5FS9t6u8i4Cvfs,IfcFlowController,M_Smoke Detector:Smoke Detector:Smoke Detector:610426,SerialNumber,195,Smoke Detector-1,B202,987530700,6,REPEATED_SERIAL
+300133,1l2cgO2D5FS9t6u8i4Cvgf,IfcFlowController,M_Smoke Detector:Smoke Detector:Smoke Detector:610469,SerialNumber,200,Smoke Detector-6,B203,987530700,6,REPEATED_SERIAL
+300167,1l2cgO2D5FS9t6u8i4Cvg_,IfcFlowController,M_Smoke Detector:Smoke Detector:Smoke Detector:610482,SerialNumber,198,Smoke Detector-4,A202,987530700,6,REPEATED_SERIAL
+300201,1l2cgO2D5FS9t6u8i4Cvhw,IfcFlowController,M_Smoke Detector:Smoke Detector:Smoke Detector:610550,SerialNumber,196,Smoke Detector-2,B101,987530700,6,REPEATED_SERIAL
+300243,2LxXBHLLv7BeFlYOC_wtRJ,IfcDistributionControlElement,M_Thermostat:Thermostat:Thermostat:610678,SerialNumber,206,Thermostat-1,B102,J86T6,1,ID_MATCH
+300317,1l2cgO2D5FS9t6u8i4CvkY,IfcDistributionControlElement,M_Thermostat:Thermostat:Thermostat:610734,SerialNumber,207,Thermostat-2,A102,J86T7,1,ID_MATCH
+300366,1pq8_0PnP2dxhiUN2win6E,IfcFlowTerminal,M_Telephone Outlet:Telophone Outlet:Telophone Outlet:611904,SerialNumber,119,Intercom-3,A103,MJUI5445,1,ID_MATCH
+300433,1l2cgO2D5FS9t6u8i4CvoP,IfcFlowTerminal,M_Telephone Outlet:Telophone Outlet:Telophone Outlet:611989,SerialNumber,118,Intercom-2,B103,MJUI5444,1,ID_MATCH
+300464,1l2cgO2D5FS9t6u8i4Cvrw,IfcFlowTerminal,M_Telephone Outlet:Telophone Outlet:Telophone Outlet:612214,SerialNumber,120,Intercom-4,A202,MJUI5446,1,ID_MATCH
+300495,1l2cgO2D5FS9t6u8i4CvtJ,IfcFlowTerminal,M_Telephone Outlet:Telophone Outlet:Telophone Outlet:612319,SerialNumber,117,Intercom-1,B202,MJUI5443,1,ID_MATCH
+310099,30wAmTVov8$h_Num9pR67y,IfcFlowTerminal,M_Microwave:760 x 400 x 450mm:760 x 400 x 450mm:615600,SerialNumber,137,Microwave-1,B103,89756735,2,REPEATED_SERIAL
+310175,0BXZ22CoT4Qw2YCiUW32ZF,IfcFlowTerminal,M_Microwave:760 x 400 x 450mm:760 x 400 x 450mm:615603,SerialNumber,138,Microwave-2,A103,89756735,2,REPEATED_SERIAL
+310209,3kSHn3rCT2Mgjzvy7hm5ie,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:615696,SerialNumber,78,Duplex Receptacle-21,A103,BJFHF4587,1,ID_MATCH
+310246,3kSHn3rCT2Mgjzvy7hm5jq,IfcFlowTerminal,M_Duplex Receptacle:Duplex Receptacle:Duplex Receptacle:615756,SerialNumber,111,Duplex Receptacle-9,B103,BJFHF4575,1,ID_MATCH
+310291,2crQZN_qT6JfzoVwnn5j7r,IfcFlowTerminal,M_Fire Alarm Control Panel:400x475:Fire Alarm Panel:617780,SerialNumber,114,Fire Alarm-1,Site,207ALM55,1,ID_MATCH
+310396,0LKhur6rD1_voREOiUHLZi,IfcFlowTerminal,M_Telephone Terminal Board:TTB 300x300:TTB1:618690,SerialNumber,205,Telophone Outlet-1,Site,0KD4,1,ID_MATCH
