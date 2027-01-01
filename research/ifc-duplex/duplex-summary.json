@@ -1,0 +1,21 @@
+{
+  "classes": {
+    "IfcDistributionControlElement": 2,
+    "IfcFlowController": 14,
+    "IfcFlowMovingDevice": 4,
+    "IfcFlowTerminal": 105
+  },
+  "component_rows_with_id": 232,
+  "counts": {
+    "ID_MATCH": 107,
+    "NO_ID_MATCH": 8,
+    "REPEATED_SERIAL": 10
+  },
+  "distinct_serials": 110,
+  "ifc_serial_placeholders": 125,
+  "ifc_spaces": 42,
+  "matched": 117,
+  "repeated_values": 3,
+  "sample_size": 125,
+  "serials_filled": 117
+}
